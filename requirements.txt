@@ -1,0 +1,11 @@
+# Dépendances Python du projet test-c
+# Installées avec Python 3.14 (D:\Cédric\tools\Python314)
+# Installation : python -m pip install -r requirements.txt
+numpy==2.5.5
+pillow==13.0.0
+pillow-avif-plugin==1.6.0
+scikit-image==0.26.0
+soundfile==0.14.0
+brotli==1.2.1
+lz4==4.4.5
+tkinterdnd2==0.7.0
