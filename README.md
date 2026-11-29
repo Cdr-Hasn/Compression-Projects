@@ -21,6 +21,32 @@ progression.
 
 ---
 
+## Captures d'écran (fonctionnement et résultats)
+
+Cliquez sur une image pour l'agrandir.
+
+**Texte**
+
+![TexteCompression1](capture/TexteCompression1.PNG)
+
+![TexteCompression2](capture/TexteCompression2.PNG)
+
+**Image**
+
+![ImageCompression1](capture/ImageCompression1.PNG)
+
+![ImageCompression2](capture/ImageCompression2.PNG)
+
+**Vidéo**
+
+![VidéoCompression1](capture/Vid%C3%A9oCompression1.PNG)
+
+![VidéoCompression2](capture/Vid%C3%A9oCompression2.PNG)
+
+![VidéoCompression3](capture/Vid%C3%A9oCompression3.PNG)
+
+---
+
 ## Fonctionnalités
 
 - **COMPRIMER (optimal)** : teste toutes les techniques, classe les résultats
@@ -98,7 +124,7 @@ python3 mini_desktop.py
 | `techniques_perte.py` | techniques avec perte via ffmpeg / Pillow |
 | `requirements.txt` | dépendances Python |
 | `lancer.bat` | lanceur Windows (ajoute ffmpeg et 7-Zip au `PATH`) |
-| `capture/` | captures d'écran des résultats |
+| `capture/` | captures d'écran du fonctionnement et des résultats |
 | `test/` | fichier de test image |
 
 ---
